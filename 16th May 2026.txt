@@ -1,0 +1,37 @@
+ShoW DAtaBAsEs;
+ 
+create database VITCampus1;
+ 
+drop database VITcampUS1;
+ 
+use vitCamPUS;
+ 
+create table CSE(
+ sid int8,
+ sname varchar(50),
+ smarks int1
+ );
+create table Mech(
+ sid int8,
+ sname varchar(50),
+ smarks int1
+ );
+create table EEE(
+ sid int8,
+ sname varchar(50),
+ smarks int1
+ );
+ 
+show tables from vitcampus;
+ 
+select * from cse;
+ 
+insert into cse values (101, 'Harshwardhan',99), (102, 'Utkarsh', 79), (103, 'Vishesh', 90), (104, 'Nitin', 91), (105, 'Saurabh', 97);
+
+insert into eee values (101, 'Harshwardhan',80), (102, 'Utkarsh', 63), (103, 'Vishesh', 60), (104, 'Nitin', 72), (105, 'Saurabh', 90);
+
+insert into mech values (101, 'Harshwardhan',89), (102, 'Utkarsh', 99), (103, 'Vishesh', 95), (104, 'Nitin', 65), (105, 'Saurabh', 71);
+
+
+
+select * from cse;
